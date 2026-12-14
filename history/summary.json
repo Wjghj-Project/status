@@ -116,11 +116,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ngnl.wiki.ico",
     "slug": "wiki-ngnl-wiki",
     "status": "down",
-    "uptime": "78.37%",
+    "uptime": "78.36%",
     "uptimeDay": "47.73%",
     "uptimeWeek": "11.30%",
     "uptimeMonth": "12.99%",
-    "uptimeYear": "73.32%",
+    "uptimeYear": "73.31%",
     "time": 1346,
     "timeDay": 547,
     "timeWeek": 2693,
@@ -238,7 +238,7 @@
       "2026-12-10": 1440,
       "2026-12-13": 1382,
       "2026-12-12": 1440,
-      "2026-12-14": 0
+      "2026-12-14": 63
     }
   },
   {
@@ -247,10 +247,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.ngnl.wiki.ico",
     "slug": "wiki-ngnl-wiki-team",
     "status": "up",
-    "uptime": "12.54%",
+    "uptime": "12.55%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "39.03%",
+    "uptimeMonth": "39.17%",
     "uptimeYear": "11.75%",
     "time": 2730,
     "timeDay": 731,
