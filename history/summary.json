@@ -13,7 +13,7 @@
     "time": 281,
     "timeDay": 382,
     "timeWeek": 371,
-    "timeMonth": 410,
+    "timeMonth": 409,
     "timeYear": 283,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 253,
     "timeDay": 109,
     "timeWeek": 216,
-    "timeMonth": 245,
+    "timeMonth": 246,
     "timeYear": 235,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 1232,
     "timeDay": 927,
     "timeWeek": 953,
-    "timeMonth": 1735,
+    "timeMonth": 1746,
     "timeYear": 1518,
     "dailyMinutesDown": {
       "2026-07-13": 969,
@@ -75,7 +75,7 @@
     "time": 224,
     "timeDay": 235,
     "timeWeek": 188,
-    "timeMonth": 212,
+    "timeMonth": 213,
     "timeYear": 210,
     "dailyMinutesDown": {
       "2026-08-06": 13,
@@ -96,7 +96,7 @@
     "time": 2591,
     "timeDay": 8525,
     "timeWeek": 5361,
-    "timeMonth": 4320,
+    "timeMonth": 4323,
     "timeYear": 2927,
     "dailyMinutesDown": {
       "2026-01-29": 46,
@@ -119,11 +119,11 @@
     "uptimeDay": "6.14%",
     "uptimeWeek": "15.15%",
     "uptimeMonth": "12.96%",
-    "uptimeYear": "69.58%",
+    "uptimeYear": "69.57%",
     "time": 1290,
     "timeDay": 850,
     "timeWeek": 503,
-    "timeMonth": 822,
+    "timeMonth": 835,
     "timeYear": 1070,
     "dailyMinutesDown": {
       "2026-01-12": 20,
@@ -254,7 +254,7 @@
       "2026-12-27": 1440,
       "2026-12-30": 1289,
       "2026-12-29": 1440,
-      "2026-12-31": 116
+      "2026-12-31": 171
     }
   },
   {
@@ -263,15 +263,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.ngnl.wiki.ico",
     "slug": "wiki-ngnl-wiki-team",
     "status": "up",
-    "uptime": "16.34%",
+    "uptime": "16.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "88.16%",
+    "uptimeMonth": "88.28%",
     "uptimeYear": "11.75%",
     "time": 2636,
     "timeDay": 598,
     "timeWeek": 625,
-    "timeMonth": 564,
+    "timeMonth": 577,
     "timeYear": 2755,
     "dailyMinutesDown": {
       "2026-11-28": 1063,
